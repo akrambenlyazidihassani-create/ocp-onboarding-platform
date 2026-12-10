@@ -1,0 +1,13 @@
+{
+  "name": "ocp-onboarding-ui",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/core": "^17.3.0",
+    "rxjs": "^7.8.1",
+    "typescript": "^5.4.0"
+  }
+}
